@@ -23,11 +23,6 @@ Para realizar la construccion del proyecto, seguir los siguientes pasos:
 4. En la llamada se almacena la respuesta del empleado que respondió y el nombre del hilo de ejecución.
 ---
 
-## Datos adicionales
-
-En la ruta com/callcenter/app/model, hay un diagrama de la solución.
----
-
 ## Consulta y envío de nuevas llamadas
 
 El sistema de llamadas incia con 12 empleados disponibles.
