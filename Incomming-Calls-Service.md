@@ -27,12 +27,12 @@ En la ruta com/callcenter/app/model, hay un diagrama de la solución.
 ## Consulta y envío de nuevas llamadas
 El sistema de llamadas incia con 12 empleados disponibles.
 1. Para enviar una llamada, enviar una peticion POST a: {host}:9999/calls/
-	{
+	`{
 		"name": "Marge Simpson",
 		"message": "You should not eat that thing",
 		"state": "PENDING",
 		"duration": 5
-	}
+	}`
 2. Para consultar todas las llamadas, enviar petición GET a: {host}:9999/calls/allcalls
 	[
 		{
